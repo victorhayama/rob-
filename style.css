@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Barra vermelha lateral */
+
+.barra-lateral {
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    width: 35px;
+    height: 100vh;
+
+    background-color: #e30613;
+}
+
+/* Botão de configurações */
+
+.configuracoes {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #e30613;
+    color: white;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+/* Conteúdo */
+
+main {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 130px;
+}
+
+/* Robô */
+
+.robo {
+    font-size: 100px;
+    margin-bottom: 10px;
+}
+
+/* Título */
+
+h1 {
+    font-size: 55px;
+    color: #202b3c;
+
+    font-weight: 700;
+
+    margin-bottom: 150px;
+}
+
+/* Campo da pergunta */
+
+.campo-pergunta {
+    width: 65%;
+
+    display: flex;
+    align-items: center;
+
+    border-bottom: 1px solid #777;
+
+    padding-bottom: 8px;
+}
+
+/* Input */
+
+.campo-pergunta input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    font-size: 18px;
+
+    padding: 10px;
+
+    color: #333;
+}
+
+.campo-pergunta input::placeholder {
+    color: #555;
+}
+
+/* Botão enviar */
+
+.campo-pergunta button {
+    width: 55px;
+    height: 55px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #e30613;
+    color: white;
+
+    font-size: 28px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efeito quando passar o mouse */
+
+.campo-pergunta button:hover {
+    background-color: #b9000b;
+}
+
+/* Resposta */
+
+#resposta {
+    width: 65%;
+
+    margin-top: 30px;
+
+    font-size: 18px;
+
+    color: #333;
+
+    text-align: center;
+}
+
+/* Logo SENAI */
+
+.logo-senai {
+    margin-top: 80px;
+
+    background-color: #e30613;
+
+    color: white;
+
+    font-weight: bold;
+
+    font-style: italic;
+
+    font-size: 22px;
+
+    padding: 5px 12px;
+}
